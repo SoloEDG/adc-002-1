@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "typecheck": "tsc --noEmit",
-    "build": "vite build"
+    "build": "vite build",
+    "verify": "node --experimental-strip-types scripts/verify-framing.ts",
+    "test": "npm run verify"
   },
   "dependencies": {
     "react": "^19.2.0",
